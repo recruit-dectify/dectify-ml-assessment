@@ -2,7 +2,7 @@
 
 ## ⏰ Submission Deadline
 
-📅 12 June 2026 (Friday) — 3:00 PM IST
+📅 19 June 2026 (Friday) — 3:00 PM IST
 
 ⚠️ You have until the stated deadline to complete and submit your solution.
 
